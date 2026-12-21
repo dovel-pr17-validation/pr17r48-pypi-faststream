@@ -17,7 +17,7 @@ jobs:
         with:  # zizmor: ignore[artipacked]
           fetch-depth: 0
           token: ${{ secrets.AUTOMERGE_TOKEN }}
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "latest"
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -77,7 +77,7 @@ jobs:
         run: python3 "$RUNNER_TEMP/create_seo_files.py" . "$RUNNER_TEMP/site_root"
 
       - name: Commit
-        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
           branch: gh-pages
           push_options: "--force"  # force push to stay with clear gh-pages branch history
